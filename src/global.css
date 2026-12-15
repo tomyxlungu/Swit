@@ -1,9 +1,89 @@
-:root {
-  --font-display:
-    Spline Sans, Inter, ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji,
-    Segoe UI Symbol, Noto Color Emoji;
-  --font-mono:
-    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New, monospace;
-  --font-rounded: 'SF Pro Rounded', 'Hiragino Maru Gothic ProN', Meiryo, 'MS PGothic', sans-serif;
-  --font-serif: Georgia, 'Times New Roman', serif;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css";
+
+@import "nativewind/theme";
+
+/* --- Tech SaaS Palette (WCAG 2.2 checked) --- */
+@theme {
+  --color-carbon: #101114; /* AAA 16.5:1 on Mist */
+  --color-mist: #eef0f2; /* AAA 16.5:1 on Carbon */
+  --color-electric: #2547e8; /* AA 5.8:1 on Mist */
+  --color-violet: #5f31c4; /* AA 6.8:1 on Mist */
+  --color-lime: #c6f04a; /* AAA 14.3:1 on Carbon */
+  --color-steel: #a3aab3; /* Muted text on Carbon */
+  --color-surface: #202329;
+  --color-surface-raised: #292d34;
+  --color-muted: #a3aab3;
+  --color-outline: #383d45;
+
+  /* --- Fonts --- */
+  --font-poppins: "Poppins", system-ui, sans-serif;
+  --font-pt-serif: "PT Serif", ui-serif, Georgia, serif;
+}
+
+/* --- Custom Fonts --- */
+
+/* Poppins */
+@font-face {
+  font-family: "Poppins";
+  src: url("./assets/fonts/Poppins/Poppins-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("./assets/fonts/Poppins/Poppins-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("./assets/fonts/Poppins/Poppins-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("./assets/fonts/Poppins/Poppins-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("./assets/fonts/Poppins/Poppins-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("./assets/fonts/Poppins/Poppins-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+}
+
+/* PT Serif */
+@font-face {
+  font-family: "PT Serif";
+  src: url("./assets/fonts/PT_Serif/PTSerif-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "PT Serif";
+  src: url("./assets/fonts/PT_Serif/PTSerif-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "PT Serif";
+  src: url("./assets/fonts/PT_Serif/PTSerif-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "PT Serif";
+  src: url("./assets/fonts/PT_Serif/PTSerif-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
 }
